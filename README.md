@@ -26,10 +26,10 @@ TrueResolvers is different — every IP is live-tested, scored, and verified bef
 <div align="center">
 <table>
 <tr>
-<td align="center"><strong>161</strong><br><sub>Validated</sub></td>
-<td align="center"><strong>10</strong><br><sub>Trusted</sub></td>
-<td align="center"><strong>13448</strong><br><sub>Tested</sub></td>
-<td align="center"><strong>Dec 12, 2026 21:48 UTC</strong><br><sub>Last Run</sub></td>
+<td align="center"><strong>6912</strong><br><sub>Validated</sub></td>
+<td align="center"><strong>4672</strong><br><sub>Trusted</sub></td>
+<td align="center"><strong>13460</strong><br><sub>Tested</sub></td>
+<td align="center"><strong>Dec 13, 2026 11:50 UTC</strong><br><sub>Last Run</sub></td>
 </tr>
 </table>
 </div>
